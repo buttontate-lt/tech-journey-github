@@ -62,41 +62,51 @@
 
   <!-- The classes below set the gradient background and center the card. -->
   <body
-    class="min-h-screen bg-gradient-to-br from-indigo-500 to-purple-600 flex justify-center items-start p-4"
+    class="min-h-screen bg-gradient-to-br from-[#0f233f] via-[#4f2683] to-[#f0b429] flex justify-center items-start p-4"
   >
-    <main class="bg-white w-full max-w-2xl my-12 p-10 rounded-2xl shadow-2xl">
+    <main class="bg-[#fdf8f0] w-full max-w-2xl my-12 p-10 rounded-2xl shadow-2xl border border-[#f0b429]/60">
       <!-- ▼▼▼ START EDITING HERE ▼▼▼ -->
 
-      <h1 class="text-4xl font-extrabold text-gray-900">
-        Hi, I'm [Your Name] <span class="inline-block">👋</span>
-      </h1>
-      <p class="text-lg text-gray-500 mt-1">
-        A future developer learning Git, GitHub, and Copilot.
-      </p>
+      <header class="flex flex-col md:flex-row items-center gap-6 rounded-2xl bg-[#0f233f] p-6 text-white shadow-lg">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Minnesota_Vikings_logo.svg"
+          alt="Minnesota Vikings logo"
+          class="w-24 h-24 object-contain"
+        />
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-[#f0b429]">
+            Skol Vikings
+          </p>
+          <h1 class="text-3xl md:text-4xl font-extrabold mt-1">
+            Hi, I'm Tate Button <span class="inline-block">👋</span>
+          </h1>
+          <p class="text-lg text-slate-200 mt-2">
+            I'm a huge Minnesota Vikings fan and I'm learning to build cool things with Git, GitHub, and Copilot.
+          </p>
+        </div>
+      </header>
 
-      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-purple-400">
+      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-[#4f2683]">
         About Me
       </h2>
       <p class="mt-3 text-gray-700">
-        Write a sentence or two about yourself here. What school do you go to?
-        What got you interested in tech?
+        I love football, game day energy, and cheering on the Vikings. I'm also getting more comfortable with web development and creating projects I can share.
       </p>
 
-      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-purple-400">
+      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-[#f0b429]">
         Things I'm Into
       </h2>
       <ul class="mt-3 space-y-1 text-gray-700 list-disc list-inside">
-        <li>Change these to your own interests</li>
-        <li>Video games, art, sports, music — anything!</li>
-        <li>Add or remove list items as you like</li>
+        <li>Minnesota Vikings football</li>
+        <li>Learning new coding skills</li>
+        <li>Making creative projects that feel personal</li>
       </ul>
 
-      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-purple-400">
+      <h2 class="text-2xl font-semibold mt-8 pb-1 border-b-4 border-[#4f2683]">
         What I'm Learning
       </h2>
       <p class="mt-3 text-gray-700">
-        Right now I'm learning how developers build and share software with
-        GitHub. This page is proof — I wrote it and published it myself!
+        Right now I'm learning how developers build and share software with GitHub. This page is proof that I can make something myself and publish it for the world to see.
       </p>
 
       <!--
@@ -107,19 +117,19 @@
       <div x-data="{ waves: 0 }" class="mt-8">
         <button
           @click="waves++"
-          class="bg-purple-600 hover:bg-purple-700 text-white font-semibold px-5 py-2 rounded-lg shadow transition"
+          class="bg-[#4f2683] hover:bg-[#3b1c68] text-white font-semibold px-5 py-2 rounded-lg shadow transition"
         >
-          <i class="fa-solid fa-hand"></i> Wave at me
+          <i class="fa-solid fa-football"></i> Give a Viking wave
         </button>
         <span x-show="waves > 0" class="ml-3 text-gray-600">
-          Thanks for the <span x-text="waves"></span> wave(s)! 👋
+          Thanks for the <span x-text="waves"></span> wave(s)! 🏈
         </span>
       </div>
 
       <!-- ▲▲▲ STOP EDITING HERE (or keep going — it's your page!) ▲▲▲ -->
 
-      <footer class="mt-10 text-center text-sm text-gray-400">
-        Built with <i class="fa-solid fa-heart text-purple-400"></i> during the
+      <footer class="mt-10 text-center text-sm text-gray-500">
+        Built with <i class="fa-solid fa-heart text-[#4f2683]"></i> during the
         Tech Journey course.
       </footer>
     </main>
